@@ -161,7 +161,7 @@ La colección **[API votacion.postman\_collection.json](./API%20votacion.postman
 
 Importando este archivo en Postman tendrás la estructura completa y lista para usar, sin necesidad de configurar manualmente cada request.
 
-![Colección en Postman](./img/postman/collection.png)
+![Colección en Postman](./img/postman.png)
 
 ---
 
